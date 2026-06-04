@@ -1,0 +1,5 @@
+venv
+
+**/.ipynb_checkpoints/
+ag_news_nlp/agnews_distilbert/
+brain_tumor_cnn/*.keras
